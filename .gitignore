@@ -1,8 +1,9 @@
 # My files and folders
 .idea
-docs
-results
-template
+docs/
+outputs/
+templates/
+stating/
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
