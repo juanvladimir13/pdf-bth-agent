@@ -61,7 +61,27 @@ def certicado_sindical_2025():
         for [grado, docente] in lector_csv:
             nombres = grado + ' ' + docente
             __crear_reconocimiento_sindical_2025(TEMPLATE_NAME, nombres)
+            
+def __crear_reconocimiento_sindical_2026(template_path: str, docente: str):
+    pdf = fitz.open(template_path)
+    pagina = pdf[0]
+    pagina.insert_text((190, 290),
+                       docente,
+                       fontsize=20,
+                       color=(0, 0, 0))
 
+    pdf.save(f"{OUTPUT_PATH}/{docente}.pdf")
+
+
+def certicado_sindical_2026():
+    INPUT_DATA = './data.csv'
+    TEMPLATE_NAME = './templates/federacion-sindicato.pdf'
+
+    with open(INPUT_DATA, mode='r', encoding='utf-8') as archivo:
+        lector_csv = csv.reader(archivo)
+        for [docente] in lector_csv:
+            nombres = docente
+            __crear_reconocimiento_sindical_2026(TEMPLATE_NAME, nombres)
 
 def __crear_certificado_carrera_2025(template_path: str, carrera: str,
                                      cursoId: int,
