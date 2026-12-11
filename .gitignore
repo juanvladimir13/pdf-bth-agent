@@ -4,6 +4,7 @@ docs/
 outputs/
 templates/
 stating/
+data/
 
 # Byte-compiled / optimized / DLL files
 __pycache__/

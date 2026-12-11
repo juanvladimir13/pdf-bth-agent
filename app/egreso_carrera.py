@@ -8,7 +8,7 @@ from .models import CampoTexto
 from .certificado_pdf import generar_certificados_csv
 from pathlib import Path
 
-def certicado_carrera() -> list[Path]:
+def egreso_carrera() -> list[Path]:
     """Genera certificados 2025/2026 usando la configuracion por defecto."""
     campos = [
         CampoTexto(

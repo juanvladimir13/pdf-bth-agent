@@ -1,4 +1,4 @@
 # -*- coding: utf-8 -*-
-from app.egreso import certicado_carrera
+from app.egreso_carrera import egreso_carrera
 
-certicado_carrera()
+egreso_carrera()

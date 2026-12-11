@@ -1,17 +1,11 @@
 # -*- coding: utf-8 -*-
-from . import certificado_pdf, egreso, generator, models
+from . import certificado_pdf, models, sindical, tecnico_medio
 from .certificado_pdf import (
     generar_certificados,
     generar_certificados_csv,
     generar_pdf,
 )
-from .egreso import certicado_carrera
-from .generator import (
-    certicado_carrera_2025,
-    certicado_sindical_2025,
-    certicado_sindical_2026,
-    certificado_2024,
-)
+from .egreso_carrera import egreso_carrera
 from .models import (
     CampoTexto,
     PatronSalida,
@@ -19,12 +13,14 @@ from .models import (
     Registro,
     ValorTexto,
 )
+from .sindical import sindical_2026
+from .tecnico_medio import tecnico_medio_2024
 
 __all__ = [
     'certificado_pdf',
-    'egreso',
-    'generator',
     'models',
+    'sindical',
+    'tecnico_medio',
     'CampoTexto',
     'PatronSalida',
     'PosicionTexto',
@@ -33,10 +29,7 @@ __all__ = [
     'generar_certificados',
     'generar_certificados_csv',
     'generar_pdf',
-    'certicado_carrera',
-    'certificado_2024',
-    'certicado_sindical_2025',
-    'certicado_sindical_2026',
-    'certicado_carrera_2025',
+    'egreso_carrera',
+    'sindical_2026',
+    'tecnico_medio_2024',
 ]
-
